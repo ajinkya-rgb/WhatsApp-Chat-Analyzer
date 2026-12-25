@@ -1,0 +1,59 @@
+25/12/26, 09:02 - Ajinkya: Good morning everyone!
+25/12/26, 09:04 - Rohan: Morning bhai
+25/12/26, 09:05 - Neha: Good morning :)
+25/12/26, 09:12 - Sameer: Aaj college kitne baje hai?
+25/12/26, 09:14 - Ajinkya: 10 baje lecture hai
+25/12/26, 09:15 - Rohan: Main thoda late aaunga
+25/12/26, 10:03 - Neha: Sir aa gaye kya?
+25/12/26, 10:04 - Ajinkya: Haan, class start ho gayi
+25/12/26, 12:30 - Sameer: Lunch?
+25/12/26, 12:32 - Rohan: Canteen chalte hain
+25/12/26, 12:34 - Neha: 5 min mein aati hu
+25/12/26, 12:36 - Ajinkya: Table reserve karna
+25/12/26, 14:10 - Rohan: Aaj ka assignment kisne likha?
+25/12/26, 14:12 - Sameer: Maine notes bheje hain
+25/12/26, 14:13 - Ajinkya: Thanks bhai
+25/12/26, 16:45 - Neha: Kal project meeting hai ya nahi?
+25/12/26, 16:47 - Ajinkya: Haan, 11 AM
+25/12/26, 16:49 - Rohan: Okay
+25/12/26, 19:20 - Sameer: Cricket khelenge kya?
+25/12/26, 19:22 - Rohan: Yes! Ground pe milte hain
+25/12/26, 19:25 - Ajinkya: Main aa raha hu
+25/12/26, 21:05 - Neha: Kal presentation ready rakhna please
+25/12/26, 21:07 - Ajinkya: Done, slides bana lunga
+25/12/26, 21:10 - Sameer: Great work team!
+
+26/12/26, 08:15 - Rohan: Good morning
+26/12/26, 08:17 - Ajinkya: Morning
+26/12/26, 08:20 - Neha: Good morning all
+26/12/26, 09:40 - Sameer: Bus late hai, 10 min
+26/12/26, 09:42 - Ajinkya: No problem
+26/12/26, 11:05 - Neha: Meeting start kare?
+26/12/26, 11:06 - Ajinkya: Haan, agenda share karta hu
+26/12/26, 11:08 - Rohan: Main bhi join ho gaya
+26/12/26, 11:15 - Ajinkya: Task 1 data cleaning, task 2 charts
+26/12/26, 11:18 - Sameer: Main charts dekh lunga
+26/12/26, 11:20 - Neha: Main report format banaungi
+26/12/26, 11:22 - Rohan: Main testing karunga
+26/12/26, 13:00 - Sameer: Lunch break?
+26/12/26, 13:02 - Neha: Yes
+26/12/26, 15:30 - Rohan: Code run ho raha hai
+26/12/26, 15:31 - Ajinkya: Nice! Error aaye toh screenshot bhejna
+26/12/26, 18:10 - Sameer: Heatmap ka idea accha hai
+26/12/26, 18:12 - Neha: Haan report mein add karenge
+26/12/26, 20:45 - Rohan: Kal final review karte hain
+26/12/26, 20:47 - Ajinkya: Sure
+
+27/12/26, 07:50 - Neha: Good morning
+27/12/26, 08:05 - Sameer: Morning!
+27/12/26, 09:30 - Ajinkya: Aaj dashboard check karna hai
+27/12/26, 09:32 - Rohan: Main laptop le aaunga
+27/12/26, 10:15 - Neha: Report ka first draft ready hai
+27/12/26, 10:17 - Ajinkya: Please group mein share karna
+27/12/26, 12:40 - Sameer: Charts update kar diye
+27/12/26, 12:42 - Rohan: Looks good
+27/12/26, 14:00 - Ajinkya: Thanks everyone
+27/12/26, 17:25 - Neha: Final review complete
+27/12/26, 17:27 - Sameer: Great work team!
+27/12/26, 21:10 - Rohan: Good night all
+27/12/26, 21:12 - Ajinkya: Good night
